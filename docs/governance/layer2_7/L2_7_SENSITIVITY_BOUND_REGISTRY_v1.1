@@ -1,0 +1,203 @@
+📘 L2.7 — Sensitivity Bound Registry Entry Structure
+
+This is not a standalone document.
+
+It is a structured JSON entry inside:
+
+GOVERNANCE_REGISTRY
+→-> Sensitivity Bound Registry
+1️⃣ PURPOSE
+
+The Sensitivity Bound Registry entry defines:
+
+What upstream perturbation is tested
+
+What downstream metric is measured
+
+How drift is quantified
+
+What threshold is constitutionally acceptable
+
+What escalation occurs if exceeded
+
+This converts “path dependence” from philosophy into enforcement.
+
+2️⃣ REGISTRY LOCATION
+
+Inside Governance Registry JSON:
+
+{
+  "sensitivity_bound_registry": {
+    "L2_7_METRIC_OUTPUT": {
+      ...
+    }
+  }
+}
+
+Key must match logical artifact name:
+
+METRIC_OUTPUT_L2_7
+3️⃣ FULL STRUCTURE (BINDING)
+{
+  "artifact": "METRIC_OUTPUT_L2_7",
+  "artifact_schema_version": "L2_7_SCHEMA_v1.1",
+  "metric_surface_version": "L2_7_METRIC_FORMAL_SURFACES_v1.1",
+  "architecture_version": "L2_7_STRUCTURAL_ARCHITECTURE_v1.0",
+
+  "upstream_dependency": {
+    "structural_artifact": "STRUCTURAL_STATE_L2_6",
+    "structural_schema_version": "L2_6_SCHEMA_v2.0",
+    "structural_invariants_version": "L2_6_STATE_MACHINE_INVARIANTS_v4.0"
+  },
+
+  "governance_parameters": {
+     "structural_injection_gamma": 0.05,
+     "gamma_bound_max": 0.10
+  },
+
+  "perturbation_model": {
+    "type": "SINGLE_BAR_STRUCTURAL_SHIFT",
+    "description": "Inject 1-bar upstream structural change at random non-freeze index",
+    "freeze_respected": true,
+    "max_perturbations_per_test": 10
+  },
+
+  "measured_outputs": [
+    "compression_score",
+    "strength_score",
+    "exhaustion_score",
+    "quality_score"
+  ],
+
+  "drift_metric_definition": {
+    "type": "MAX_ABSOLUTE_DEVIATION",
+    "formula": "max(|metric_new_t - metric_baseline_t|)",
+    "measurement_window": "t >= perturbation_index"
+  },
+
+  "secondary_drift_metrics": {
+    "rank_displacement": {
+      "enabled": false
+    }
+  },
+
+  "thresholds": {
+    "compression_score": 0.25,
+    "strength_score": 1.0,
+    "exhaustion_score": 0.25,
+    "quality_score": 0.55
+  },
+
+  "aggregation_rule": {
+    "across_time": "MAX",
+    "across_assets": "MAX",
+    "final_violation_condition": "ANY_METRIC_EXCEEDS_THRESHOLD"
+  },
+
+  "evaluation_scope": {
+    "exclude_freeze_prefix": true,
+    "freeze_timestamp_source": "Freeze Authority Registry"
+  },
+
+  "escalation_policy": {
+    "on_threshold_breach": "CI_BLOCK",
+    "requires_version_increment": true,
+    "requires_migration_report": true
+  },
+
+  "registry_version": "L2_7_SENSITIVITY_v1.1"
+}
+4️⃣ FIELD EXPLANATION (CONSTITUTIONAL)
+artifact
+
+Logical name of downstream artifact.
+
+Must match artifact contract exactly.
+
+metric_surface_version
+
+Ensures drift bound is tied to a specific mathematical surface version.
+
+If formula changes → version bump required.
+
+perturbation_model
+
+Defines the upstream disturbance model.
+
+For L2.7, allowed:
+
+SINGLE_BAR_STRUCTURAL_SHIFT
+
+SMALL_STRUCTURAL_AMPLITUDE_SHIFT
+
+NUMERIC_PRECISION_SHIFT (if L2 upgraded)
+
+Not allowed:
+
+Random noise injection
+
+Future bar mutation
+
+Freeze mutation
+
+drift_metric_definition
+
+Defines exactly how drift is measured.
+
+Allowed drift metrics:
+
+MAX_ABSOLUTE_DEVIATION
+
+RMS_DEVIATION
+
+CUMULATIVE_DEVIATION
+
+Must be deterministic.
+
+thresholds
+
+These are constitutional numeric declarations.
+
+They are not arbitrary.
+
+Changing them requires:
+
+Minor or Major version bump (depending on magnitude)
+
+Registry update
+
+CI enforcement update
+
+aggregation_rule
+
+Defines:
+
+Worst-case drift across time
+
+Worst-case drift across assets
+
+Layer 2.7 uses MAX because:
+
+It is path-dependent and non-linear.
+
+We guard the worst-case.
+
+evaluation_scope
+
+Freeze must always be excluded.
+
+Prefix drift is never allowed.
+
+Sensitivity only applies post-perturbation, post-freeze.
+
+escalation_policy
+
+If threshold exceeded:
+
+CI blocks release
+
+Version increment required
+
+Migration documentation required
+
+Economic Continuity invariant invoked

@@ -1,0 +1,58 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific - RS Research (Governed Pipeline)
+# Large / Generated Data Artifacts (NEVER commit)
+data/derived/**
+data/raw_production/**
+data/raw_staging/**
+data/governance/**
+!data/derived/README.md
+!data/raw_staging/README.md
+
+# Large data formats
+*.parquet
+*.json
+!governance/governance_registry.json
+!governance/snapshots/*.json
+
+# Node / Vite UI
+node_modules/
+dist/
+build/
+.yarn/
+*.log
+
+# AI / Temp / Junk (from previous sessions)
+temp/
+temp_*/
+ai_generated_/
+backup_*/
+tmp_*.py
+_check_*.py
+governance_incident_*.json
+hash_run*.txt
+pipeline_run.log
+test_siap.json
+inventory.json
+
+# OS
+.DS_Store
+Thumbs.db

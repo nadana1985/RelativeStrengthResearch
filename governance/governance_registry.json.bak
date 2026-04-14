@@ -1,0 +1,84 @@
+{
+    "artifact_hash_map": {
+        "LAYER1": "MISSING",
+        "LAYER2": "MISSING",
+        "LAYER2_6": "MISSING",
+        "LAYER2_7": "MISSING",
+        "LAYER4B": "MISSING",
+        "LAYER5": "MISSING",
+        "RAW_L1": "cc0300a04c8625c58ddfab1b9c0eb6d461285d33e6d0003c2d5608e5a74038d0"
+    },
+    "constitution_version_registry": "v2.0",
+    "environment_hash": "66dbe4ec4ad12ddf6d92375e9ea546be85c0f95150ae8871b487b804001003b8",
+    "execution_registry": {
+        "code_identity_hash": "d262aed7565d6d84e6af8b3f117fc2f82e6e88fc5ac14cec38f9d51d2584f12b",
+        "environment_fingerprint": {
+            "architecture": "AMD64",
+            "blas_name": "scipy-openblas",
+            "blas_version": "0.3.27",
+            "container_sha256": "NOT_IN_CONTAINER",
+            "mkl_num_threads": "1",
+            "numexpr_num_threads": "1",
+            "numpy_version": "2.1.1",
+            "omp_num_threads": "1",
+            "openblas_num_threads": "1",
+            "os_release": "10",
+            "platform": "Windows-10-10.0.19045-SP0",
+            "py_hash_seed": "NOT_SET",
+            "python_version": "3.13.4"
+        },
+        "execution_registry_hash": "4c9ac6bb12eb61b83dbf0d20878ef674a64a8c0e8ef845c37a36bda2b620955d"
+    },
+    "freeze_authority_registry": {
+        "freeze_timestamp_ms": 1742256000000
+    },
+    "governance_state": {
+        "activation_snapshot": "F:\\RelativeStrengthResearch\\governance\\snapshots\\siap_snapshot__3127acf21d3643f65f4652f3240b05ef267e69aac62f3be5189f293ef3e72943.json",
+        "activation_system_hash": "3127acf21d3643f65f4652f3240b05ef267e69aac62f3be5189f293ef3e72943",
+        "activation_timestamp_utc": "2026-03-19T02:55:00Z",
+        "state": "ACTIVE"
+    },
+    "registry_hash": "d1ca70a42e5a1b2b81a5be632d955e3ed27db85d865a64111a9df5f9032212c5",
+    "siap_snapshot_registry": [
+        "3127acf21d3643f65f4652f3240b05ef267e69aac62f3be5189f293ef3e72943"
+    ],
+    "stage_registry": {
+        "LAYER1": {
+            "artifact_path": "data/raw_production/",
+            "contract_version": "v1.2",
+            "last_updated_utc": "2026-03-19T02:53:21Z",
+            "script": "src_v2/layer1/l1_governance_pipeline.py",
+            "sha256": "547d1f5fb27cdb14df3ef2b90122d6f7fc107dda8b4f2673a5a82d81cd66cd1d"
+        },
+        "LAYER2": {
+            "artifact_path": "data/derived/layer2/",
+            "contract_version": "v1.0",
+            "script": "src_v2/layer2/orchestrator_entry.py"
+        },
+        "LAYER2_6": {
+            "artifact_path": "data/derived/layer2_6/",
+            "contract_version": "v1.0",
+            "script": "src_v2/layer2_6/orchestrator_entry.py"
+        },
+        "LAYER2_6_DAILY": {
+            "artifact_path": "data/derived/layer2_6_daily/",
+            "contract_version": "L2.6_RS_DAILY_v1",
+            "script": "src_v2/layer2_6_daily/orchestrator_entry.py"
+        },
+        "LAYER2_7": {
+            "artifact_path": "data/derived/layer2_7/",
+            "contract_version": "L2.7_RS_DUAL_RES_v1",
+            "script": "src_v2/layer2_7/orchestrator_entry.py"
+        },
+        "LAYER4B": {
+            "artifact_path": "data/derived/layer5_ctle/",
+            "contract_version": "v2.1",
+            "script": "src_v2/layer4b/orchestrator_entry.py"
+        },
+        "LAYER5": {
+            "artifact_path": "data/derived/layer5/",
+            "contract_version": "v1.0",
+            "script": "src_v2/layer5/run_layer5_production.py"
+        }
+    }
+}

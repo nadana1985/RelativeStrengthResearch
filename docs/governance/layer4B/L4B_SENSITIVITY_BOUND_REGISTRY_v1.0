@@ -1,0 +1,18 @@
+# L4B_SENSITIVITY_BOUND_REGISTRY_v1.0
+
+## 1. SENSITIVITY MEASUREMENTS
+Cross-sectional sensitivity must measure:
+max(|rank_new - rank_base|)
+
+and
+
+max(|percentile_new - percentile_base|)
+
+## 2. PERTURBATION MODEL
+- Single asset metric perturbation
+- Multi-asset micro-perturbation
+- Universe membership edge-case
+
+## 3. DRIFT THRESHOLDS
+Define acceptable drift thresholds:
+- Rank instability beyond the defined threshold must block CI.

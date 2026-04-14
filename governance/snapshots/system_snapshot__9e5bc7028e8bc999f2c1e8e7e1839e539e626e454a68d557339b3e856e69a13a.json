@@ -1,0 +1,22 @@
+{
+  "artifact_hash_map": {
+    "CTLE_L4B_V2": "2c85509d1ccf19ee01ebeaf7585a573b9738b9adc6e7c82cdcd647badde61fb5",
+    "FINAL_L5_V2": "885d75fefa99a440e3aaf9fb7aef6165ea0b97165c8d359ad8b8a19e5726d39a",
+    "LAYER4B": "2c85509d1ccf19ee01ebeaf7585a573b9738b9adc6e7c82cdcd647badde61fb5",
+    "LAYER5": "885d75fefa99a440e3aaf9fb7aef6165ea0b97165c8d359ad8b8a19e5726d39a",
+    "METRIC_L2_7": "18b05cf2e66ee148a6b745cfe95e39df6264be9444897948d308df4c18568358",
+    "RAW_L1": "24f728c6064b1b2bce58037c791dd7a401e3953d3faaf8e7b9ffd0f49ce6416f",
+    "RS_L2": "be78e97677b40ca7cd68bc3a2bcc29f34dfa7d210635bc73c30544cd5a40d118",
+    "STRUCTURAL_L2_6": "4e35e39602381fab36c2e454a7caeaccf421a4b963a7a0f0e704c33bfb30cc83"
+  },
+  "audit_validated": false,
+  "code_identity_hash": "dd33d3f0d64e7196528880c35c4b6e448f4a8b39b6afcba4af1c420fbc0c911a",
+  "constitution_version": "v2.0",
+  "environment_fingerprint": "66dbe4ec4ad12ddf6d92375e9ea546be85c0f95150ae8871b487b804001003b8",
+  "execution_registry_hash": "9ef03dbd0826481f39690bfea021bbfedb5243121a1139c4ded6dbe97717ce1e",
+  "freeze_prefix_sha": "dd71966b46d8f2871468063f54fe2b074d848c0e1b778a7bd4c30be17418b0f8",
+  "governance_state": "ACTIVE",
+  "stage_registry_hash": "bc451524c7e0f7c7d07271c77ab1a54223652261a04d54dff28d214ac558d7d5",
+  "system_hash": "9e5bc7028e8bc999f2c1e8e7e1839e539e626e454a68d557339b3e856e69a13a",
+  "timestamp_utc": "2026-04-08T06:50:17Z"
+}

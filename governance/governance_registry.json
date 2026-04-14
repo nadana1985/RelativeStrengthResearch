@@ -1,0 +1,104 @@
+{
+  "artifact_hash_map": {
+    "CTLE_L4B_V2": "2c85509d1ccf19ee01ebeaf7585a573b9738b9adc6e7c82cdcd647badde61fb5",
+    "EXTREMES_L2_8": "dc319884ca0663bb379251e06c4f95b3d5c5bc81a48f0f5a1dc3b0489525d792",
+    "FINAL_L5_V2": "885d75fefa99a440e3aaf9fb7aef6165ea0b97165c8d359ad8b8a19e5726d39a",
+    "LAYER4B": "2c85509d1ccf19ee01ebeaf7585a573b9738b9adc6e7c82cdcd647badde61fb5",
+    "LAYER5": "885d75fefa99a440e3aaf9fb7aef6165ea0b97165c8d359ad8b8a19e5726d39a",
+    "METRIC_L2_7": "83d8ebc194514ac9a64ed342a32626e2e283f5087a32d665a363d6b7a2d6103e",
+    "RAW_L1": "24f728c6064b1b2bce58037c791dd7a401e3953d3faaf8e7b9ffd0f49ce6416f",
+    "RS_L2": "2e7139b17634cd41e9608a261a7ae92005da9100370a7abf83a12621648eede0",
+    "STRUCTURAL_L2_6": "0049c97ef5747753c61710fef8347b74cf385e8630826b845dae61c5767fabf6"
+  },
+  "constitution_version_registry": "v2.0",
+  "environment_hash": "66dbe4ec4ad12ddf6d92375e9ea546be85c0f95150ae8871b487b804001003b8",
+  "execution_registry": {
+    "code_identity_hash": "6432893ce8fd82b7574ec220cb5fb793d19f2d2263990a2e63eacb509960fd5b",
+    "environment_fingerprint": {
+      "architecture": "AMD64",
+      "blas_name": "scipy-openblas",
+      "blas_version": "0.3.27",
+      "container_sha256": "NOT_IN_CONTAINER",
+      "mkl_num_threads": "NOT_SET",
+      "numexpr_num_threads": "NOT_SET",
+      "numpy_version": "2.1.1",
+      "omp_num_threads": "NOT_SET",
+      "openblas_num_threads": "NOT_SET",
+      "os_release": "10",
+      "platform": "Windows-10-10.0.19045-SP0",
+      "py_hash_seed": "NOT_SET",
+      "python_version": "3.13.4"
+    },
+    "execution_registry_hash": "9ef03dbd0826481f39690bfea021bbfedb5243121a1139c4ded6dbe97717ce1e"
+  },
+  "freeze_authority_registry": {
+    "freeze_date_utc": "2026-04-05",
+    "freeze_timestamp_ms": 1775433600000
+  },
+  "governance_state": {
+    "activation_snapshot": "governance/snapshots/system_snapshot__3366ae014830817f96523cad69dcc53d526d8614cbc9fb26fddd0fddf1e8f154.json",
+    "activation_system_hash": "3366ae014830817f96523cad69dcc53d526d8614cbc9fb26fddd0fddf1e8f154",
+    "activation_timestamp_utc": "2026-04-09T04:42:00Z",
+    "state": "ACTIVE"
+  },
+  "registry_hash": "66442e600ffd9799d34b94b6b00cb65d050987c1b3033c260974e2cca273c93c",
+  "siap_snapshot_registry": [
+    "3127acf21d3643f65f4652f3240b05ef267e69aac62f3be5189f293ef3e72943",
+    "f68ccd7f33dd92f6b155d5c9585f42e37e84d385acf507e4d91b2659b536cd4e",
+    "ccf99abcf1aa73d2b96e03093297b3d0d665d1a8e45ad00a4da769e343864cbe",
+    "dca0e71d50ef21174a721710cb1ac5a575465f88973a3e6cc5fa76af381ea3e2",
+    "2a1538be04051ed1bd23b6c3c28e831828142e347506bfedfe600468062d162a",
+    "ad704651a4e100cfd48985a65f6c9e692a3abe9c04ff94783c32ed1ee7c22195",
+    "65e75481b00dacbd927537bb0de894c4855cb80c3897cf6e34aff9c3f8c0870a",
+    "25f9d2a016fbd98b2a214cffd35c8c305d718e659aa1f0cc34afbba989cfddf0",
+    "909f8d7cdc5ace8bdbd27e0ed3b3819e6758a971db7e68183aed9c86bee834d8",
+    "e65198eb2cfef5e85b8f2be8262a55473ba0b49481de4712621656aa8d5f0e22",
+    "4bc2598e942ba43a08c992585c2bc8655a210db01904c8431d0b5701c0286507",
+    "cdd43786fed7aed5b8af044d97be4cad8942aa95d63c688dbeee5efc01ad4209",
+    "11a396572852dfb7471ab9d79e3c0ba2ba6e40974cf55ae683969474610591b0"
+  ],
+  "stage_registry": {
+    "LAYER1": {
+      "artifact_path": "data/raw_production/",
+      "contract_version": "v1.2",
+      "last_updated_utc": "2026-04-07T17:49:08Z",
+      "script": "src_v2/layer1/l1_governance_pipeline.py",
+      "sha256": "d69120bf975d01af99132882cedfd979242d7348ba83fcc8241e4236c7dc32a4"
+    },
+    "LAYER2": {
+      "artifact_path": "data/derived/layer2/",
+      "contract_version": "v1.0",
+      "script": "src_v2/layer2/orchestrator_entry.py"
+    },
+    "LAYER2_6": {
+      "artifact_path": "data/derived/layer2_6/",
+      "contract_version": "v1.0",
+      "script": "src_v2/layer2_6/orchestrator_entry.py"
+    },
+    "LAYER2_6_DAILY": {
+      "artifact_path": "data/derived/layer2_6_daily/",
+      "contract_version": "L2.6_RS_DAILY_v1",
+      "script": "src_v2/layer2_6_daily/orchestrator_entry.py"
+    },
+    "LAYER2_7": {
+      "artifact_path": "data/derived/layer2_7/",
+      "contract_version": "L2.7_RS_DUAL_RES_v1",
+      "script": "src_v2/layer2_7/orchestrator_entry.py"
+    },
+    "LAYER2_8": {
+      "artifact_path": "data/derived/layer2_8_extremes/",
+      "contract_version": "L2.8_EXTREMES_v1.0",
+      "script": "src_v2/layer2_8_extremes/orchestrator_entry.py"
+    },
+    "LAYER4B": {
+      "artifact_path": "data/derived/layer5_ctle/",
+      "contract_version": "v2.1",
+      "script": "src_v2/layer4b/orchestrator_entry.py"
+    },
+    "LAYER5": {
+      "artifact_path": "data/derived/layer5/",
+      "contract_version": "L5_SCHEMA_v2.0",
+      "script": "src_v2/layer5/run_layer5_production.py"
+    }
+  }
+}

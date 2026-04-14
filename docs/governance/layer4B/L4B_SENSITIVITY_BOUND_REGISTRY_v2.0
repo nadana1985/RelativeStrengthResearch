@@ -1,0 +1,16 @@
+# L4B_SENSITIVITY_BOUND_REGISTRY_v2.0
+
+## REGISTRY IDENTITY
+* registry_version: v2.0
+* CI enforcement flag: TRUE
+
+## PERTURBATION BOUNDS
+* max_rank_displacement_threshold: 150
+* max_percentile_drift_threshold: 50.1
+
+## EVALUATION PROTOCOL
+* evaluation_window_definition: Strict cross-sectional snapshot boundaries only; no multi-period smoothing windows.
+* perturbation_protocol_version: v2.0
+* evaluation_methodology: absolute displacement count + max percentile delta
+
+Threshold violation → CI Block. Nullification of artifact issuance.
